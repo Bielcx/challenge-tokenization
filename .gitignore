@@ -21,3 +21,23 @@ node_modules
 
 # cli
 dist
+
+# environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Next.js
+.next
+out
+
+# Hardhat
+artifacts
+cache
+typechain-types
+coverage
+
+# logs
+*.log
+yarn-error.log
